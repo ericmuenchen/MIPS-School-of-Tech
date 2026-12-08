@@ -49,6 +49,9 @@ it every syllabus loses its stylesheet.
   components, guidelines, the academic calendar, both templates. `styles.css`
   is the only runtime dependency; its `readme.md` is the brand bible.
 - `assets/logo/`, `assets/course-logos/` — vector brand marks, each with a README.
+- `apps-script/` — the Google Apps Script project, synced with clasp (set up by
+  `tools/clasp-setup.sh`). Edit here; the instructor runs `clasp push` locally
+  to send changes to Google. The cloud session cannot push to Google itself.
 
 ## Brand
 
