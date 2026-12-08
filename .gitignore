@@ -1,0 +1,3 @@
+# clasp sign-in credentials. clasp keeps these in your home folder;
+# this stops a copy from ever being committed by accident.
+.clasprc.json
